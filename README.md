@@ -6,6 +6,10 @@ Gamemode de rol medieval para **open.mp**, ambientado en un reino ficticio del s
 
 El proyecto original fue escrito desde cero para open.mp: unas 200.000 líneas de Pawn, 2.608 commits entre el 17 de agosto y el 12 de octubre de 2026, un mapa propio con alrededor de 3.800 modelos personalizados y cuatro componentes de open.mp escritos o adaptados para él. Medieval Roleplay existe desde 2018; estas fechas corresponden a la reescritura para open.mp.
 
+Repositorio original: <https://github.com/DignitySAMP/medieval-roleplay>
+
+Esta publicación añade la traducción completa al español y los ajustes necesarios para ejecutarla en un servidor local.
+
 Tráiler: <https://www.youtube.com/watch?v=56eelPx1J4M>
 
 Primera partida: <https://www.youtube.com/watch?v=qp4mTQ01Amg>
